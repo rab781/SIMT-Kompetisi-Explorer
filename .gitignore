@@ -1,1 +1,27 @@
+# Rahasia
 .env
+.env.*
+!.env.example
+
+# Dependensi dan hasil build
+node_modules/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Test
+test-results/
+playwright-report/
+
+# Data hasil scraping dan Python lama
+__pycache__/
+*.pyc
+*.db
+/legacy/data_kurasi_simt.csv
+.scraper_progress.json
+
+# Supabase lokal
+supabase/.branches/
+supabase/.temp/

@@ -1,0 +1,37 @@
+# Portal di server sendiri, dibuka ke publik lewat Cloudflare Tunnel. Panduan: docs/DEPLOY.md
+services:
+  web:
+    build:
+      context: .
+      args:
+        SITE_URL: https://lomba.rab.my.id
+    env_file: .env.web
+    environment:
+      SITE_URL: https://lomba.rab.my.id
+    # Jangan menambah `ports`: portal harus selalu dibuka lewat Cloudflare agar alamat IP pengirim dapat dipercaya.
+    expose: ["3000"]
+    restart: unless-stopped
+    init: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 1g
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/privasi').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      start_period: 20s
+    logging:
+      options: { max-size: 10m, max-file: "3" }
+
+  tunnel:
+    image: cloudflare/cloudflared:latest
+    command: tunnel --no-autoupdate run
+    env_file: .env.tunnel
+    depends_on:
+      web:
+        condition: service_healthy
+    restart: unless-stopped
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    logging:
+      options: { max-size: 10m, max-file: "3" }

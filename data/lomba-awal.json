@@ -1,0 +1,732 @@
+{
+  "checkedAt": "2026-12-24",
+  "lomba": [
+    {
+      "id": "de032aa9-92fa-400a-a4bf-3f27f674c787",
+      "title": "Tech League 2026",
+      "organizerName": "GDGoC IPB University",
+      "officialUrl": "https://league.gdgocipb.com/",
+      "summary": "Tiga cabang: pengembangan perangkat lunak, desain UI/UX, dan rencana bisnis. Final digelar daring, lalu penghargaan diberikan secara luring.",
+      "registrationOpensAt": "2026-12-07",
+      "registrationClosesAt": "2027-01-04T23:59",
+      "endsAt": "2027-01-30",
+      "openToStudents": true,
+      "educationLevels": [
+        "d3",
+        "d4",
+        "s1"
+      ],
+      "fields": [
+        "teknologi",
+        "desain",
+        "bisnis"
+      ],
+      "feeType": "paid",
+      "feeMin": 79000,
+      "feeMax": 79000,
+      "format": "online",
+      "participation": "team",
+      "teamMin": 2,
+      "teamMax": 4
+    },
+    {
+      "id": "2f6aa1a6-01d3-4df9-bf5c-1e6709aa7369",
+      "title": "DINACOM 12.0",
+      "organizerName": "Dinus Computer Club, Universitas Dian Nuswantoro",
+      "officialUrl": "https://dinacom.dnccudinus.org/",
+      "summary": "Peserta mengirim proposal dan video ide aplikasi. Finalis mengikuti hackathon 12 jam di Semarang dan membayar biaya final Rp100.000 per tim.",
+      "registrationOpensAt": "2026-12-07",
+      "registrationClosesAt": "2027-01-17",
+      "startsAt": "2027-01-18",
+      "endsAt": "2027-02-01",
+      "openToStudents": true,
+      "educationLevels": [
+        "d3",
+        "d4",
+        "s1"
+      ],
+      "fields": [
+        "teknologi"
+      ],
+      "feeType": "paid",
+      "feeMin": 60000,
+      "feeMax": 80000,
+      "format": "hybrid",
+      "provinceCode": "33",
+      "participation": "team",
+      "teamMin": 3,
+      "teamMax": 5
+    },
+    {
+      "id": "f34c263c-261f-4f67-8d98-85cf108bdf43",
+      "title": "LUNATHON 2027",
+      "organizerName": "Pusat Studi Teknologi Informasi Universitas Bandar Lampung",
+      "officialUrl": "https://lunathon.psti-ubl.id/",
+      "summary": "Hackathon daring selama tujuh hari. Subtema baru diumumkan saat pembukaan, lalu finalis mempresentasikan karyanya di depan juri.",
+      "registrationOpensAt": "2026-12-15",
+      "registrationClosesAt": "2027-01-31T15:00",
+      "startsAt": "2027-02-04",
+      "endsAt": "2027-02-22",
+      "openToStudents": true,
+      "educationLevels": [
+        "d3",
+        "d4",
+        "s1"
+      ],
+      "fields": [
+        "teknologi"
+      ],
+      "feeType": "paid",
+      "feeMin": 50000,
+      "feeMax": 50000,
+      "format": "online",
+      "participation": "team",
+      "note": "Ukuran tim ada di guidebook PDF yang belum dibaca."
+    },
+    {
+      "id": "032f3fb2-bc0d-4f67-8387-f2216cc956a8",
+      "title": "STATIC ANAVA #21",
+      "organizerName": "Himpunan Mahasiswa Statistika UGM",
+      "officialUrl": "https://anavafest.com/lomba/static",
+      "summary": "Lomba esai yang mengulas masalah di sekitar dengan sudut pandang statistika. Enam finalis presentasi di Yogyakarta.",
+      "registrationOpensAt": "2026-12-05",
+      "registrationClosesAt": "2027-01-02",
+      "startsAt": "2026-12-06",
+      "endsAt": "2027-01-31",
+      "openToStudents": true,
+      "educationLevels": [],
+      "fields": [
+        "karya-tulis",
+        "data"
+      ],
+      "feeType": "paid",
+      "feeMin": 75000,
+      "feeMax": 110000,
+      "format": "hybrid",
+      "provinceCode": "34",
+      "note": "Laman menulis 'Mahasiswa' tanpa rincian jenjang dan ukuran tim."
+    },
+    {
+      "id": "386ba3e3-8f8f-4921-b06d-65efd0e0d7b4",
+      "title": "KIS ANAVA #21",
+      "organizerName": "Himpunan Mahasiswa Statistika UGM",
+      "officialUrl": "https://anavafest.com/lomba/kis",
+      "summary": "Kompetisi infografis statistika untuk mahasiswa. Karya dikumpulkan daring dan finalnya berlangsung di Yogyakarta.",
+      "registrationOpensAt": "2026-12-05",
+      "registrationClosesAt": "2027-01-02",
+      "endsAt": "2027-01-31",
+      "openToStudents": true,
+      "educationLevels": [],
+      "fields": [
+        "data",
+        "desain"
+      ],
+      "feeType": "paid",
+      "feeMin": 75000,
+      "feeMax": 110000,
+      "format": "hybrid",
+      "provinceCode": "34",
+      "participation": "team",
+      "note": "Ukuran tim tidak disebutkan di laman."
+    },
+    {
+      "id": "0f577ff7-ded4-4ac0-a5d9-7519e4c42a79",
+      "title": "DataVers ANAVA #21",
+      "organizerName": "Himpunan Mahasiswa Statistika UGM",
+      "officialUrl": "https://anavafest.com/lomba/datavers",
+      "summary": "Kompetisi data science untuk mahasiswa. Penyisihan dikerjakan daring selama sembilan hari, lalu finalis bertanding di Yogyakarta.",
+      "registrationOpensAt": "2026-12-05",
+      "registrationClosesAt": "2026-12-31",
+      "startsAt": "2027-01-04",
+      "endsAt": "2027-01-31",
+      "openToStudents": true,
+      "educationLevels": [],
+      "fields": [
+        "data",
+        "teknologi"
+      ],
+      "feeType": "paid",
+      "feeMin": 90000,
+      "feeMax": 125000,
+      "format": "hybrid",
+      "provinceCode": "34",
+      "participation": "team",
+      "note": "Ukuran tim tidak disebutkan di laman."
+    },
+    {
+      "id": "5e9a416c-5d86-4608-82ce-f684533845eb",
+      "title": "Jejama CTF Season 1",
+      "organizerName": "Lampung Cyber Security",
+      "officialUrl": "https://www.jejamactf.my.id/",
+      "summary": "Kompetisi keamanan siber dengan format capture the flag untuk tim beranggotakan tiga orang.",
+      "registrationClosesAt": "2027-01-04",
+      "startsAt": "2027-01-10",
+      "openToStudents": true,
+      "educationLevels": [],
+      "fields": [
+        "teknologi"
+      ],
+      "feeType": "paid",
+      "feeMin": 50000,
+      "feeMax": 50000,
+      "participation": "team",
+      "teamMin": 3,
+      "teamMax": 3,
+      "note": "Jadwal bertentangan. Situs: tutup 4 Januari, penyisihan 10 Januari, final luring 24 Januari. Guidebook: tutup 23 Januari, penyisihan 30 Januari, final daring 6 Februari. Yang disimpan jadwal situs; format dan tanggal final dikosongkan."
+    },
+    {
+      "id": "98bb95cf-fa5b-4857-8a80-f31c1d20a03e",
+      "title": "COKO 2027",
+      "organizerName": "Commistra",
+      "officialUrl": "https://coko.commistra.com/",
+      "summary": "Olimpiade ekonomi, akuntansi, dan perpajakan berupa soal pilihan ganda berbasis komputer. Terbuka untuk semua jurusan.",
+      "registrationOpensAt": "2026-11-15",
+      "registrationClosesAt": "2027-01-13",
+      "startsAt": "2027-01-23",
+      "endsAt": "2027-01-30",
+      "openToStudents": true,
+      "educationLevels": [],
+      "fields": [
+        "bisnis"
+      ],
+      "feeType": "paid",
+      "feeMin": 30000,
+      "feeMax": 35000,
+      "format": "online",
+      "participation": "team",
+      "teamMin": 2,
+      "teamMax": 2,
+      "note": "Lima tim pertama di gelombang 1 gratis; gelombang itu sudah lewat."
+    },
+    {
+      "id": "28ca013e-1035-4350-b39d-b6e22c8a2ff6",
+      "title": "Golden Quill 2027",
+      "organizerName": "Aksa Inovasi",
+      "officialUrl": "https://www.aksainovasi.com/golden-quill",
+      "summary": "Lomba esai nasional yang sepenuhnya daring. Peserta cukup mengirim naskah tanpa tahap presentasi.",
+      "registrationOpensAt": "2026-12-08",
+      "registrationClosesAt": "2027-01-30",
+      "endsAt": "2027-02-06",
+      "openToStudents": true,
+      "educationLevels": [
+        "d3",
+        "d4",
+        "s1"
+      ],
+      "fields": [
+        "karya-tulis"
+      ],
+      "feeType": "paid",
+      "feeMin": 15000,
+      "feeMax": 39000,
+      "format": "online",
+      "participation": "both",
+      "teamMin": 1,
+      "teamMax": 3
+    },
+    {
+      "id": "aacbc4e2-d9db-439e-8af5-39fc122fb111",
+      "title": "Lomba Esai RDK UGM 1448 H",
+      "organizerName": "Ramadhan di Kampus UGM 1448 H",
+      "officialUrl": "https://drive.google.com/file/d/17ClfLHC-QilcDrjZLq4sVmwaQwwON0FM/view",
+      "summary": "Lomba esai untuk pelajar SMA dan mahasiswa. Enam karya terbaik dipresentasikan lewat Zoom.",
+      "registrationOpensAt": "2026-12-20",
+      "registrationClosesAt": "2027-01-18",
+      "endsAt": "2027-02-20",
+      "openToStudents": true,
+      "educationLevels": [
+        "d3",
+        "d4",
+        "s1"
+      ],
+      "fields": [
+        "karya-tulis"
+      ],
+      "feeType": "paid",
+      "feeMin": 25001,
+      "feeMax": 30001,
+      "format": "online",
+      "participation": "both",
+      "teamMin": 1,
+      "teamMax": 3
+    },
+    {
+      "id": "c52bb5de-2af5-4b5d-8097-53f339fbe52b",
+      "title": "Lomba Business Plan RDK UGM 1448 H",
+      "organizerName": "Ramadhan di Kampus UGM 1448 H",
+      "officialUrl": "https://drive.google.com/file/d/1mUUlR0FBMuQKDw64Rih3PTkI2I1zf5Dh/view",
+      "summary": "Peserta mulai dari Business Model Canvas, lanjut ke proposal usaha di semifinal, lalu presentasi di final. Semua tahap berlangsung daring.",
+      "registrationOpensAt": "2026-12-20",
+      "registrationClosesAt": "2027-01-10",
+      "endsAt": "2027-02-14",
+      "openToStudents": true,
+      "educationLevels": [
+        "d3",
+        "d4",
+        "s1"
+      ],
+      "fields": [
+        "bisnis"
+      ],
+      "feeType": "paid",
+      "feeMin": 55004,
+      "feeMax": 65004,
+      "format": "online",
+      "participation": "team",
+      "teamMin": 2,
+      "teamMax": 3
+    },
+    {
+      "id": "e0ea277b-d55c-422c-903e-b39f738cac75",
+      "title": "Lomba Poster Infografis RDK UGM 1448 H",
+      "organizerName": "Ramadhan di Kampus UGM 1448 H",
+      "officialUrl": "https://drive.google.com/file/d/1ctLdBvNYdC1v9ficie0PbPbA8yjR1BOT/view",
+      "summary": "Lomba poster infografis ukuran A3 dengan beberapa pilihan subtema. Karya dikirim dan dinilai secara daring.",
+      "registrationOpensAt": "2026-12-20",
+      "registrationClosesAt": "2027-01-18",
+      "endsAt": "2027-02-14",
+      "openToStudents": true,
+      "educationLevels": [
+        "d3",
+        "d4",
+        "s1"
+      ],
+      "fields": [
+        "desain"
+      ],
+      "feeType": "paid",
+      "feeMin": 25002,
+      "feeMax": 30002,
+      "format": "online",
+      "participation": "both",
+      "teamMin": 1,
+      "teamMax": 2
+    },
+    {
+      "id": "4fffb723-de04-4a19-80c4-c10c85b41aa8",
+      "title": "Lomba Dai RDK UGM 1448 H",
+      "organizerName": "Ramadhan di Kampus UGM 1448 H",
+      "officialUrl": "https://drive.google.com/file/d/1avG1H80cuVnyt5l1h0u0CegZPd5a3Pfm/view",
+      "summary": "Lomba ceramah perorangan. Penyisihan lewat naskah dan video, lalu finalis tampil di Masjid Kampus UGM.",
+      "registrationOpensAt": "2026-12-20",
+      "registrationClosesAt": "2027-01-10",
+      "startsAt": "2027-01-14",
+      "endsAt": "2027-02-20",
+      "openToStudents": true,
+      "educationLevels": [
+        "d3",
+        "d4",
+        "s1"
+      ],
+      "fields": [
+        "lainnya"
+      ],
+      "feeType": "paid",
+      "feeMin": 20000,
+      "feeMax": 30000,
+      "format": "hybrid",
+      "provinceCode": "34",
+      "participation": "individual"
+    },
+    {
+      "id": "40d1ace5-cb73-4cbf-8587-35c40a2184e0",
+      "title": "Lomba Azan RDK UGM 1448 H",
+      "organizerName": "Ramadhan di Kampus UGM 1448 H",
+      "officialUrl": "https://drive.google.com/file/d/1n9sh80dqMKEpGCtrmzcQmyTmz2asMtlC/view",
+      "summary": "Lomba azan lewat kiriman video, khusus laki-laki muslim. Mahasiswa bergabung di kategori yang sama dengan pelajar SMA.",
+      "registrationOpensAt": "2026-12-20",
+      "registrationClosesAt": "2027-02-07",
+      "endsAt": "2027-02-20",
+      "openToStudents": true,
+      "educationLevels": [
+        "d3",
+        "d4",
+        "s1"
+      ],
+      "fields": [
+        "seni",
+        "lainnya"
+      ],
+      "feeType": "paid",
+      "feeMin": 20000,
+      "feeMax": 25000,
+      "format": "online",
+      "participation": "individual"
+    },
+    {
+      "id": "1f7b2be9-687d-49f1-9239-9edb2d90c0c3",
+      "title": "Lomba Kaligrafi KRNH Competition 2027",
+      "organizerName": "Kampus Ramadan Nurul Huda UNS",
+      "officialUrl": "https://drive.google.com/file/d/1JVYxir4USw3cORGs1Rbs9IYEPyBY9mPR/view",
+      "summary": "Lomba melukis kaligrafi di atas kanvas, langsung di Masjid Nurul Huda UNS. Kuotanya 25 peserta.",
+      "registrationOpensAt": "2026-12-14",
+      "registrationClosesAt": "2027-01-15",
+      "startsAt": "2027-02-06",
+      "endsAt": "2027-02-20",
+      "openToStudents": true,
+      "educationLevels": [
+        "d3",
+        "d4",
+        "s1"
+      ],
+      "fields": [
+        "seni"
+      ],
+      "feeType": "paid",
+      "feeMin": 35000,
+      "feeMax": 35000,
+      "format": "offline",
+      "provinceCode": "33",
+      "participation": "individual"
+    },
+    {
+      "id": "ba52053a-aa05-459d-a9e5-47d4e00a806c",
+      "title": "Lomba Sketsa KRNH Competition 2027",
+      "organizerName": "Kampus Ramadan Nurul Huda UNS",
+      "officialUrl": "https://drive.google.com/file/d/11wAitOIdmAGg9q_o2JqCMcWFZUx6DgQB/view",
+      "summary": "Lomba sketsa tangan berlatar Masjid Nurul Huda UNS dengan tema kepedulian lingkungan. Karya fisik ukuran A3 harus tiba di Surakarta sebelum tenggat.",
+      "registrationOpensAt": "2026-12-14",
+      "registrationClosesAt": "2027-01-15",
+      "endsAt": "2027-02-20",
+      "openToStudents": true,
+      "educationLevels": [
+        "d3",
+        "d4",
+        "s1"
+      ],
+      "fields": [
+        "seni"
+      ],
+      "provinceCode": "33",
+      "participation": "individual",
+      "note": "Panduan tidak menyebutkan biaya pendaftaran."
+    },
+    {
+      "id": "26969672-627d-442c-8864-ad8d6e9f9b84",
+      "title": "Lomba Masjid Plan KRNH Competition 2027",
+      "organizerName": "Kampus Ramadan Nurul Huda UNS",
+      "officialUrl": "https://drive.google.com/file/d/1KAnYEpUCLa5M9RoO7visQOC1d4LiCMRi/view",
+      "summary": "Lomba proposal pengembangan masjid khusus mahasiswa. Lima tim terbaik presentasi di Masjid Nurul Huda UNS.",
+      "registrationOpensAt": "2026-12-14",
+      "registrationClosesAt": "2027-01-15",
+      "startsAt": "2027-01-18",
+      "endsAt": "2027-02-20",
+      "openToStudents": true,
+      "educationLevels": [
+        "d3",
+        "d4",
+        "s1"
+      ],
+      "fields": [
+        "karya-tulis",
+        "sosial"
+      ],
+      "format": "hybrid",
+      "provinceCode": "33",
+      "participation": "team",
+      "teamMin": 3,
+      "teamMax": 3,
+      "note": "Panduan tidak menyebutkan biaya pendaftaran."
+    },
+    {
+      "id": "340553bd-91a7-4e08-ac32-67df30a8e254",
+      "title": "Lomba Video Kreatif KRNH Competition 2027",
+      "organizerName": "Kampus Ramadan Nurul Huda UNS",
+      "officialUrl": "https://drive.google.com/file/d/1VK7goJRaiEBY2NbpQiHmrAMghklw9pYv/view",
+      "summary": "Lomba film pendek berdurasi tiga sampai tujuh menit, khusus mahasiswa. Karya diunggah ke Instagram dan dinilai daring.",
+      "registrationOpensAt": "2026-12-14",
+      "registrationClosesAt": "2027-01-15",
+      "startsAt": "2027-01-18",
+      "endsAt": "2027-02-20",
+      "openToStudents": true,
+      "educationLevels": [
+        "d3",
+        "d4",
+        "s1"
+      ],
+      "fields": [
+        "seni"
+      ],
+      "format": "online",
+      "participation": "team",
+      "teamMin": 3,
+      "teamMax": 5,
+      "note": "Panduan tidak menyebutkan biaya pendaftaran."
+    },
+    {
+      "id": "6ab99caf-1f0e-4bc3-80b8-36bcf2f9ecfd",
+      "title": "Lomba Dai KRNH Competition 2027",
+      "organizerName": "Kampus Ramadan Nurul Huda UNS",
+      "officialUrl": "https://drive.google.com/file/d/1nAyTG1T_H4h-IcHfNcGeigONvVxzLuCJ/view",
+      "summary": "Lomba ceramah untuk muslim dan muslimah berusia 16 sampai 24 tahun. Seleksi lewat video, sedangkan final digelar di Surakarta.",
+      "registrationOpensAt": "2026-12-14",
+      "registrationClosesAt": "2027-01-15",
+      "startsAt": "2027-01-18",
+      "endsAt": "2027-02-20",
+      "openToStudents": true,
+      "educationLevels": [],
+      "fields": [
+        "lainnya"
+      ],
+      "format": "hybrid",
+      "provinceCode": "33",
+      "participation": "individual",
+      "note": "Panduan tidak menyebutkan biaya pendaftaran."
+    },
+    {
+      "id": "9101d739-a1ea-4122-b514-b7876f15364b",
+      "title": "Lomba Esai VINATION #5",
+      "organizerName": "Pers Mahasiswa Visi Universitas Pendidikan Ganesha",
+      "officialUrl": "https://drive.google.com/drive/folders/1f8fC4YjImz6GrGSzCKobdZdvCL9JGgc7",
+      "summary": "Lomba esai perorangan untuk pelajar dan mahasiswa. Delapan finalis mempresentasikan gagasannya di depan juri.",
+      "registrationOpensAt": "2026-12-21",
+      "registrationClosesAt": "2027-01-24",
+      "startsAt": "2027-01-27",
+      "endsAt": "2027-02-14",
+      "openToStudents": true,
+      "educationLevels": [],
+      "fields": [
+        "karya-tulis"
+      ],
+      "feeType": "paid",
+      "feeMin": 35000,
+      "feeMax": 50000,
+      "participation": "individual",
+      "note": "Panduan tidak menyebutkan apakah presentasi final daring atau luring."
+    },
+    {
+      "id": "8f088d1e-4326-4aa4-9c98-1ae5363b53ef",
+      "title": "I-CHALLENGE 2027 Essay Competition",
+      "organizerName": "Himpunan Mahasiswa Teknik Kimia Universitas Brawijaya",
+      "officialUrl": "https://drive.google.com/drive/folders/1YDkngivI33v8lBEO8oJFXgPU0I8MBrgO",
+      "summary": "Lomba esai yang diawali seleksi abstrak. Tim yang lolos mengirim naskah penuh, lalu finalis presentasi di Universitas Brawijaya.",
+      "registrationOpensAt": "2026-12-23",
+      "registrationClosesAt": "2027-01-13",
+      "startsAt": "2027-01-28",
+      "endsAt": "2027-04-18",
+      "openToStudents": true,
+      "educationLevels": [
+        "d3",
+        "d4",
+        "s1"
+      ],
+      "fields": [
+        "karya-tulis",
+        "sains"
+      ],
+      "feeType": "paid",
+      "feeMin": 90000,
+      "feeMax": 130000,
+      "format": "hybrid",
+      "provinceCode": "35",
+      "participation": "team",
+      "teamMin": 2,
+      "teamMax": 3,
+      "note": "Tenggat 13 Januari untuk abstrak. Biaya dibayar saat mengirim naskah penuh, 29 Januari sampai 25 Februari."
+    },
+    {
+      "id": "39147196-4bed-4dce-9222-67ac886f0f03",
+      "title": "ADVOCURA 2027",
+      "organizerName": "SCOPE CIMSA Indonesia",
+      "officialUrl": "https://drive.google.com/drive/folders/1iK__QSCc0c1XbVoU0X9U_sfOprDSQx6z",
+      "summary": "Lomba debat internasional berbahasa Inggris untuk mahasiswa dari semua jurusan. Anggota tim boleh berasal dari kampus berbeda.",
+      "registrationClosesAt": "2027-01-02",
+      "startsAt": "2027-01-09",
+      "endsAt": "2027-01-16",
+      "openToStudents": true,
+      "educationLevels": [
+        "d3",
+        "d4",
+        "s1"
+      ],
+      "fields": [
+        "debat",
+        "bahasa",
+        "kesehatan"
+      ],
+      "feeType": "paid",
+      "feeMin": 250000,
+      "feeMax": 300000,
+      "format": "online",
+      "participation": "team",
+      "teamMin": 2,
+      "teamMax": 2
+    },
+    {
+      "id": "fa6dabb4-354a-48d2-a157-37fa1b5905f7",
+      "title": "MTIC 2027 Karya Tulis Ilmiah",
+      "organizerName": "Computer Engineering Telkom University Surabaya",
+      "officialUrl": "https://drive.google.com/file/d/1FszSKHKVXQFWoRHgUU4w5Jo56REdDDVE/view",
+      "summary": "Lomba karya tulis inovasi teknologi medis yang berlanjut ke pembuatan purwarupa. Finalis memamerkan karyanya di Surabaya.",
+      "registrationOpensAt": "2026-12-09",
+      "registrationClosesAt": "2026-12-30",
+      "startsAt": "2027-01-10",
+      "endsAt": "2027-03-22",
+      "openToStudents": true,
+      "educationLevels": [
+        "d3",
+        "d4",
+        "s1"
+      ],
+      "fields": [
+        "teknologi",
+        "kesehatan",
+        "karya-tulis"
+      ],
+      "feeType": "paid",
+      "feeMin": 75000,
+      "feeMax": 100000,
+      "format": "hybrid",
+      "provinceCode": "35",
+      "participation": "both",
+      "teamMin": 1,
+      "teamMax": 2,
+      "note": "Tenggat berbeda: teks pengumuman menulis 30 Desember, guidebook menulis 31 Desember dengan kemungkinan perpanjangan 1 sampai 3 Januari. Yang disimpan tanggal lebih awal."
+    },
+    {
+      "id": "e178a487-d361-46ad-bec2-b9fd75b09590",
+      "title": "TangenFest #1 Data Science Competition",
+      "organizerName": "Tangen",
+      "officialUrl": "https://fest.tangen.co.id/",
+      "summary": "Peserta membangun model lewat Kaggle dari kasus yang dirilis panitia, lalu finalis mempresentasikan hasilnya.",
+      "registrationOpensAt": "2026-11-01",
+      "registrationClosesAt": "2027-01-07T12:00",
+      "startsAt": "2027-01-08",
+      "endsAt": "2027-01-24",
+      "openToStudents": true,
+      "educationLevels": [
+        "d3",
+        "d4",
+        "s1"
+      ],
+      "fields": [
+        "data",
+        "teknologi"
+      ],
+      "note": "Biaya, ukuran tim, dan format final tidak disebutkan di laman."
+    },
+    {
+      "id": "8277e4be-75df-4321-9885-cb0ed976bc8f",
+      "title": "ASC27 Student Supercomputer Challenge",
+      "organizerName": "Asia Supercomputer Community",
+      "officialUrl": "https://www.asc-events.net/StudentChallenge/ASC27/Register.php",
+      "summary": "Kompetisi superkomputer internasional. Tim berisi lima mahasiswa S1 dengan satu dosen pembimbing; finalis merakit klaster di lokasi final.",
+      "registrationOpensAt": "2026-11-19",
+      "registrationClosesAt": "2027-01-10T23:00",
+      "startsAt": "2027-01-11",
+      "endsAt": "2027-05-19",
+      "openToStudents": true,
+      "educationLevels": [
+        "s1"
+      ],
+      "fields": [
+        "teknologi",
+        "sains"
+      ],
+      "format": "hybrid",
+      "participation": "team",
+      "teamMin": 5,
+      "teamMax": 5,
+      "note": "Tenggat resmi tengah malam UTC+8, sama dengan pukul 23.00 WIB. Biaya dan lokasi final tidak disebutkan."
+    },
+    {
+      "id": "7cfe0d70-1c02-49c0-b47c-c732c96fe4ef",
+      "title": "Lomba Esai Ilmiah FISCOM 1448 H",
+      "organizerName": "Perpustakaan Masjid Fatimatuzzahra",
+      "officialUrl": "https://drive.google.com/file/d/1GmW0xJwB_GCx5AzQPlHr6qTc27uGV2Az/view",
+      "summary": "Lomba esai ilmiah bertema keislaman untuk umum berusia 17 sampai 25 tahun. Finalis presentasi langsung di Masjid Fatimatuzzahra.",
+      "registrationOpensAt": "2026-12-22",
+      "registrationClosesAt": "2027-01-30T23:59",
+      "startsAt": "2027-02-01",
+      "endsAt": "2027-02-20",
+      "openToStudents": true,
+      "educationLevels": [],
+      "fields": [
+        "karya-tulis"
+      ],
+      "format": "hybrid",
+      "participation": "team",
+      "teamMax": 3,
+      "note": "Panduan tidak menyebutkan biaya dan kota."
+    },
+    {
+      "id": "16c48197-aac9-4c09-8f2e-bca132e85437",
+      "title": "Lomba Cerpen Islami FISCOM 1448 H",
+      "organizerName": "Perpustakaan Masjid Fatimatuzzahra",
+      "officialUrl": "https://linktr.ee/FISCOM1448H",
+      "summary": "Lomba menulis cerita pendek islami untuk umum berusia 17 sampai 25 tahun. Naskah dikirim secara daring.",
+      "registrationOpensAt": "2026-12-22",
+      "registrationClosesAt": "2027-01-30T23:59",
+      "startsAt": "2027-02-01",
+      "endsAt": "2027-02-20",
+      "openToStudents": true,
+      "educationLevels": [],
+      "fields": [
+        "karya-tulis",
+        "seni"
+      ],
+      "participation": "individual",
+      "note": "Panduan tidak menyebutkan biaya."
+    },
+    {
+      "id": "1ee435cb-ba1b-4660-9618-6a4bb8201ef5",
+      "title": "Lomba Poster Edukasi Zakat HUT ke-26 BAZNAS",
+      "organizerName": "Badan Amil Zakat Nasional (BAZNAS)",
+      "officialUrl": "https://drive.google.com/file/d/1j1JjLOIeCmS7tKqYRUJhv_8hZRrGPWIi/view",
+      "summary": "Lomba poster edukasi zakat untuk umum. Karya tidak boleh dibuat atau disunting dengan bantuan AI.",
+      "registrationOpensAt": "2026-12-23",
+      "registrationClosesAt": "2027-01-31",
+      "startsAt": "2027-02-01",
+      "endsAt": "2027-02-12",
+      "openToStudents": true,
+      "educationLevels": [],
+      "fields": [
+        "desain",
+        "sosial"
+      ],
+      "format": "online",
+      "participation": "both",
+      "note": "Terbuka untuk umum; panduan tidak menyebutkan biaya."
+    },
+    {
+      "id": "e563aa17-fb7a-4994-9626-c2a288169804",
+      "title": "Lomba Video Reels dan TikTok HUT ke-26 BAZNAS",
+      "organizerName": "Badan Amil Zakat Nasional (BAZNAS)",
+      "officialUrl": "https://drive.google.com/file/d/1mx3Wgogjp-8OGMvPH0nanbjX1-XYJ9yW/view",
+      "summary": "Lomba video vertikal 30 sampai 90 detik tentang zakat, infak, sedekah, atau peran BAZNAS. Terbuka untuk umum.",
+      "registrationOpensAt": "2026-12-23",
+      "registrationClosesAt": "2027-01-31",
+      "startsAt": "2027-02-01",
+      "endsAt": "2027-02-12",
+      "openToStudents": true,
+      "educationLevels": [],
+      "fields": [
+        "seni",
+        "sosial"
+      ],
+      "format": "online",
+      "participation": "both",
+      "note": "Terbuka untuk umum; panduan tidak menyebutkan biaya."
+    },
+    {
+      "id": "a44f02c7-77c5-4b9c-90e2-71af70662424",
+      "title": "Lomba Konten Carousel Edukasi Zakat HUT ke-26 BAZNAS",
+      "organizerName": "Badan Amil Zakat Nasional (BAZNAS)",
+      "officialUrl": "https://drive.google.com/file/d/1PaGNS69ZxAwV9sEgD4TLVttXqCggKjfI/view",
+      "summary": "Lomba konten Instagram berisi 5 sampai 10 slide tentang zakat. Terbuka untuk umum, perorangan maupun kelompok.",
+      "registrationOpensAt": "2026-12-23",
+      "registrationClosesAt": "2027-01-31",
+      "startsAt": "2027-02-01",
+      "endsAt": "2027-02-12",
+      "openToStudents": true,
+      "educationLevels": [],
+      "fields": [
+        "desain",
+        "sosial"
+      ],
+      "format": "online",
+      "participation": "both",
+      "note": "Terbuka untuk umum; panduan tidak menyebutkan biaya."
+    }
+  ]
+}

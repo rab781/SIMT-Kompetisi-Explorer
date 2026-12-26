@@ -1,0 +1,38 @@
+{
+  "name": "portal-lomba",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @portal-lomba/web",
+    "build": "npm run build -w @portal-lomba/web",
+    "typecheck": "npm run typecheck --workspaces",
+    "lint": "eslint . --max-warnings=0 --cache --cache-location node_modules/.cache/eslint/",
+    "check": "npm run typecheck && npm run lint",
+    "test": "vitest run",
+    "test:db": "npm run test:db -w @portal-lomba/db && npm run test:db -w @portal-lomba/scraper",
+    "test:e2e": "playwright test",
+    "admin:create": "node --env-file=apps/web/.env.local scripts/create-admin.mjs",
+    "lomba:import": "node --env-file=apps/web/.env.local scripts/import-lomba.mjs",
+    "db:start": "supabase start -x realtime,storage-api,imgproxy,edge-runtime,logflare,vector,supavisor,studio,postgres-meta",
+    "db:migrate": "supabase migration up",
+    "db:stop": "supabase stop",
+    "scrape": "node --env-file-if-exists=apps/web/.env.local node_modules/jiti/lib/jiti-cli.mjs packages/scraper/src/cli.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^24.0.0",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "16.5.3",
+    "jiti": "^2.7.0",
+    "supabase": "^3.7.0",
+    "typescript": "~6.0.0",
+    "vitest": "^5.1.2"
+  }
+}

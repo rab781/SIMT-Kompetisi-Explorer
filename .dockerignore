@@ -1,0 +1,15 @@
+# Rahasia tidak boleh masuk image.
+**/.env*
+.git
+**/node_modules
+**/.next
+**/*.tsbuildinfo
+.github
+.kiro
+.vscode
+data
+docs
+legacy
+supabase
+test-results
+playwright-report

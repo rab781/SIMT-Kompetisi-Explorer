@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/* Nama token mengikuti shadcn/ui agar komponennya dapat ditambahkan tanpa penyesuaian warna. */
+@theme inline {
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+
+  --color-background: #ffffff;
+  --color-foreground: #14231f;
+  --color-muted: #f0f5f2;
+  --color-muted-foreground: #4c5f58;
+  --color-primary: #0b5d4b;
+  --color-primary-hover: #084638;
+  --color-primary-foreground: #ffffff;
+  --color-border: #d3ddd8;
+  /* Batas kontrol formulir: kontras minimal 3:1 terhadap latar. */
+  --color-input: #74867f;
+  /* Kuning hanya untuk tenggat dan peringatan. */
+  --color-deadline: #ffd23f;
+  --color-danger: #a3221a;
+}
+
+@layer base {
+  :focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}
